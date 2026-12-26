@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Jahnavi Pamulapati, Cloud Operations, SRE and DevOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F33"/>
+      <stop offset="1" stop-color="#0F4C5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <g fill="#2DD4BF" fill-opacity="0.18">
+    <circle cx="1040" cy="60" r="90"/>
+    <circle cx="1130" cy="190" r="60"/>
+    <circle cx="960" cy="210" r="36"/>
+  </g>
+  <rect x="64" y="64" width="6" height="132" rx="3" fill="#2DD4BF"/>
+  <text x="92" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Jahnavi Pamulapati</text>
+  <text x="92" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#5EEAD4">Cloud Operations  ·  SRE  ·  DevOps</text>
+  <text x="92" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#A7B6C6">Kubernetes  ·  CI/CD  ·  Observability  ·  Incident response</text>
+</svg>
