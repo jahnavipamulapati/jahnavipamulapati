@@ -2,6 +2,10 @@
   <img src="assets/banner.svg" alt="Jahnavi Pamulapati: Cloud Operations, SRE and DevOps" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/jahnavi42/">LinkedIn</a> · <a href="https://youtu.be/B87wmxWPKMQ">Demo video</a> · <a href="https://github.com/jahnavipamulapati/ai-progressive-delivery">AI delivery project</a> · <a href="https://github.com/jahnavipamulapati/ReliantOps">ReliantOps</a>
+</p>
+
 I work on cloud operations, SRE and DevOps. I like building systems that fail safely, then breaking them on purpose to measure how they recover.
 
 Both projects below run on a laptop. Results come from local tests and planned drills, not from production, and each repo records its limits.
